@@ -1,0 +1,19 @@
+{
+  "name": "mall-swarm-demo",
+  "system": "mall-swarm",
+  "role": "SERVICE",
+  "description": "微服务远程调用示例服务（Feign / 负载均衡等技术验证用途）。",
+  "techStack": "Java 17 / Spring Boot 3.5.14 / Spring Cloud Alibaba / Nacos",
+  "isEntry": false,
+  "allowAgentModify": true,
+  "buildCommand": "mvn -q -DskipTests package",
+  "testCommand": "mvn -q test",
+  "dependsOn": [
+    "mall-swarm-mbg"
+  ],
+  "modules": [
+    "mall-demo"
+  ],
+  "language": "Java",
+  "port": 8082
+}
